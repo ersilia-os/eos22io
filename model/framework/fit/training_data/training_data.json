@@ -1,0 +1,39 @@
+{
+  "eos_id": "eos22io",
+  "slug": "idl-ppbopt",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "ml_task": "regression",
+  "status": "extracted",
+  "licence_note": "Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "none",
+  "training_subset": "train_split",
+  "n_trained": 3136,
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "ppb_fraction",
+      "status": "extracted",
+      "file": "data/ppb_fraction.csv",
+      "n_rows": 3136,
+      "label_type": "continuous",
+      "label_rule": "fraction bound to human plasma proteins, 0 to 1 (no unit)",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos22io/blob/eb2020301cac626053726151d7b596d6dc422ecd/model/framework/code/idl_ppb_/ppb_3922.csv",
+      "source_key": "columns cano_smiles and endpoint, rows with set_split train",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "unrecorded",
+      "evidence": "The set_split column marks the rows. The model gives an error of 0.112 on the test rows, as in the paper.",
+      "note": "Not stored: the validation set (392 compounds) and the test set (393).",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
